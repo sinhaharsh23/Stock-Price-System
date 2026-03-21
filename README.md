@@ -17,11 +17,11 @@ The Stock Price System is a web-based application designed to track, analyze, an
 
 🛠️ Tech Stack
 
-Frontend: HTML, CSS, JavaScript / React
 
-Backend: Python (Flask / FastAPI / Django) or Node.js
 
-Database: MySQL / MongoDB / PostgreSQL
+Backend: Python 
+
+Database: MySQL 
 
 APIs: Alpha Vantage, Yahoo Finance, or similar stock data API
 
